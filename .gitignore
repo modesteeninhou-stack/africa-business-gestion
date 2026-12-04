@@ -1,0 +1,23 @@
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.bak
+
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+
+# Sauvegardes de bases de données
+*.sql.gz
+*.dump
+sauvegarde_*.sql
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuration locale de VS Code
+.vscode/
